@@ -31,7 +31,7 @@ Designed to follow the cross-agent **Agent Skills** layout (`skills/gomoku-auto/
 ## Repository Layout
 
 ```text
-ios-gomoku-auto-skill/
+gomoku-auto/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
@@ -82,8 +82,8 @@ This skill works **completely standalone** using its built-in `ios_channel.py`. 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/MagicReader/ios-gomoku-auto-skill.git
-cd ios-gomoku-auto-skill
+git clone https://github.com/MagicReader/gomoku-auto.git
+cd gomoku-auto
 
 # 2. Install Python dependencies
 pip install -r requirements.txt
@@ -151,7 +151,7 @@ This repository follows the open **Agent Skills** directory standard (`skills/go
 Works across **Antigravity, Claude Code, Codex, Cursor, Windsurf, OpenCode**, and other compatible agents:
 
 ```bash
-npx skills add MagicReader/ios-gomoku-auto-skill
+npx skills add MagicReader/gomoku-auto
 ```
 
 Then install Python deps & Rapfi once:
@@ -166,7 +166,7 @@ python ~/.agents/skills/gomoku-auto/scripts/setup_rapfi.py
 
 Paste this prompt into **Codex, Claude Code, DeepSeek Harness, or Antigravity** and let the agent install everything automatically:
 
-> Install the `gomoku-auto` skill from `https://github.com/MagicReader/ios-gomoku-auto-skill`:
+> Install the `gomoku-auto` skill from `https://github.com/MagicReader/gomoku-auto`:
 > 1. Install `skills/gomoku-auto` into your skill directory (or clone the repo locally).
 > 2. Run `pip install -r requirements.txt` and `python skills/gomoku-auto/scripts/setup_rapfi.py`.
 > 3. Run `python skills/gomoku-auto/scripts/test_offline.py` to verify vision and Rapfi work.
@@ -178,13 +178,13 @@ Paste this prompt into **Codex, Claude Code, DeepSeek Harness, or Antigravity** 
 
 #### 1. Google Antigravity
 - **Workspace install**: copy `skills/gomoku-auto/` into `<your-workspace>/.agents/skills/gomoku-auto/`.
-- **Global install**: copy `skills/gomoku-auto/` into `~/.agents/skills/gomoku-auto/` (or run `npx skills add MagicReader/ios-gomoku-auto-skill`).
+- **Global install**: copy `skills/gomoku-auto/` into `~/.agents/skills/gomoku-auto/` (or run `npx skills add MagicReader/gomoku-auto`).
 - **Usage**: Start a game on your iPhone and type `/gomoku-auto`, `"take over gomoku"`, or `"接管五子棋"`. Antigravity automatically manages the background task, sends per-game battle reports, waits 1 minute for the next game, and prompts before auto-exiting.
 
 #### 2. OpenAI Codex CLI
 - **Install**:
   ```bash
-  git clone https://github.com/MagicReader/ios-gomoku-auto-skill.git /tmp/gomoku-skill
+  git clone https://github.com/MagicReader/gomoku-auto.git /tmp/gomoku-skill
   mkdir -p ~/.codex/skills
   cp -r /tmp/gomoku-skill/skills/gomoku-auto ~/.codex/skills/gomoku-auto
   pip install -r /tmp/gomoku-skill/requirements.txt
@@ -196,7 +196,7 @@ Paste this prompt into **Codex, Claude Code, DeepSeek Harness, or Antigravity** 
 #### 3. Anthropic Claude Code
 - **Install**:
   ```bash
-  git clone https://github.com/MagicReader/ios-gomoku-auto-skill.git /tmp/gomoku-skill
+  git clone https://github.com/MagicReader/gomoku-auto.git /tmp/gomoku-skill
   mkdir -p ~/.claude/skills
   cp -r /tmp/gomoku-skill/skills/gomoku-auto ~/.claude/skills/gomoku-auto
   pip install -r /tmp/gomoku-skill/requirements.txt
