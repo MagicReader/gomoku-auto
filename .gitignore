@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Downloaded Rapfi binaries & NNUE weights (fetched via setup_rapfi.py)
+skills/gomoku-auto/scripts/engines/
+engines/
+
+# Runtime logs & debug screenshots
+skills/gomoku-auto/scripts/logs/
+logs/
+*.png
+*.jpg
+!docs/*.png
+!docs/*.jpg
